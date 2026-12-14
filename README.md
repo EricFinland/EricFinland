@@ -17,7 +17,7 @@
 - 🌐 Website: https://ericcatalano.dev
 - 💼 LinkedIn: https://www.linkedin.com/in/eric-catalano/
 - 🐙 Github (counterintuitive) :https://github.com/EricFinland
-- ⚛︎ Stackoverflow : https://stackoverflow.com/users/32206976/eric-catalano
+- 🤗 Hugging Face : https://huggingface.co/IonizedFinland
 - DreamIT ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ (Join Waitlist): https://dreamit.build/
 
 
