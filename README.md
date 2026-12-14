@@ -19,6 +19,7 @@
 - 🐙 Github (counterintuitive) :https://github.com/EricFinland
 - 🤗 Hugging Face : https://huggingface.co/IonizedFinland
 - DreamIT ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ (Join Waitlist): https://dreamit.build/
+- 🌡️ Room Temp (the world's least helpful language model): https://huggingface.co/spaces/IonizedFinland/room-temp
 
 
 <a href="https://www.linkedin.com/in/eric-catalano/">
